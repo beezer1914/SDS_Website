@@ -45,8 +45,7 @@ npm run check        # verifies old URLs still resolve / redirect (run after bui
 5. **Forms**: enable form detection, then set a notification to email `sigmadeltasigma@sds1914.com`.
 
 ### 3. Cutover (later)
-- Before touching DNS, write down the current **MX records** so `@sds1914.com` email keeps working.
-- Point the domain to Netlify; keep WordPress around for about 30 days as a fallback.
+Follow the [Bluehost to Netlify migration plan](docs/bluehost-to-netlify.md) for the WordPress archive, Google Workspace checks, website cutover, DNS delegation and rollback.
 
 ## How editors build pages
 

@@ -46,6 +46,12 @@ export default function Header({ groups, logoUrl, headerTitle, headerSubtitle }:
           <a href="/contact/" className="rounded px-3 py-2 text-sm font-medium hover:text-sigma">Contact</a>
           <a href={CHAPTEROPS_URL} className="px-3 py-2 text-sm font-medium hover:text-sigma">Members</a>
           <a href="/partner/" className="primary-link ml-2">Partner with us</a>
+          <a
+  href="https://chapterops.bluecolumnsystems.com/give/65a2397f-3f82-4fd1-8aca-f66ad9839b9d"
+  className="primary-link ml-2"
+>
+  Donate to Sigma Delta Sigma
+</a>
         </nav>
 
         {/* Mobile toggle */}
