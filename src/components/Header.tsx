@@ -71,6 +71,13 @@ export default function Header({ groups, logoUrl, headerTitle, headerSubtitle }:
       {open && (
         <nav id="mobile-nav" className="max-h-[80dvh] overflow-y-auto border-t border-sigma-light px-4 pb-6 lg:hidden" aria-label="Mobile">
           <a href="/partner/" onClick={close} className="block border-b border-sigma-light py-3 font-semibold text-sigma">Partner with us</a>
+          <a
+            href="https://chapterops.bluecolumnsystems.com/give/65a2397f-3f82-4fd1-8aca-f66ad9839b9d"
+            onClick={close}
+            className="block border-b border-sigma-light py-3 font-semibold text-sigma"
+>
+  Donate to Sigma Delta Sigma
+</a>
           {groups.map((g) => (
             <div key={g.label} className="border-b border-sigma-light py-3">
               <p className="text-xs font-semibold uppercase tracking-wide text-muted">{g.label}</p>
