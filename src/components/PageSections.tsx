@@ -197,7 +197,7 @@ async function SectionView({ s, homepage }: { s: Section; homepage: boolean }) {
         if (!photos.length) return null;
         if (isHomeShowcase) {
           return (
-            <Wrap s={s} className="grid items-center gap-8 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] md:gap-12">
+            <Wrap s={s} className="grid grid-cols-1 items-center gap-8 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] md:gap-12">
               <div>
                 {s.heading && <h2 className="font-display text-4xl leading-tight tracking-tight text-sigma-dark lg:text-5xl">{s.heading}</h2>}
                 {s.intro && <p className="mt-4 max-w-md text-base leading-relaxed opacity-90">{s.intro}</p>}

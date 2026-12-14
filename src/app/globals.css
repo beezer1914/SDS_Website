@@ -125,7 +125,7 @@ body {
 @media (max-width: 780px) {
   .chapter-hero, .inquiry-layout { grid-template-columns: 1fr; }
   .chapter-hero-copy { padding: 2.5rem max(1rem, 4vw); }
-  .chapter-hero h1 { font-size: clamp(3.3rem, 10vw, 5rem); }
+  .chapter-hero h1 { font-size: clamp(min(3.3rem, 13vw), 10vw, 5rem); }
   .story-layout { grid-template-columns: 1fr; gap: 1.75rem; }
   .story-layout > img { max-height: 23rem; }
 }
